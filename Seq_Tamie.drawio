@@ -1,0 +1,2346 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/22.1.2 Chrome/114.0.5735.289 Electron/25.9.4 Safari/537.36" pages="11">
+  <diagram id="w1CXc3sI-ZWsnwxeSvax" name="Page-22">
+    <mxGraphModel dx="1414" dy="849" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="085lsYlxyAI1F-zsbePC-30" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="760" width="20" x="110" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-31" parent="085lsYlxyAI1F-zsbePC-30" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="100" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-32" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Khách hàng" vertex="1">
+          <mxGeometry height="30" width="80" x="80" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-33" edge="1" parent="1" source="085lsYlxyAI1F-zsbePC-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Truy cập trang &quot;Giỏ hàng&quot;">
+          <mxGeometry relative="1" x="-0.049" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="280" y="310" />
+              <mxPoint x="280" y="304" />
+            </Array>
+            <mxPoint x="265" y="304" as="sourcePoint" />
+            <mxPoint x="430" y="304" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-34" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=180;height=30;" value="alt" vertex="1">
+          <mxGeometry height="440" width="890" x="50" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-37" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Đang giữ hàng]" vertex="1">
+          <mxGeometry height="30" width="90" x="140" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-38" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.001;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50.0000000000001" y="591.1999999999999" as="sourcePoint" />
+            <mxPoint x="939.9999999999999" y="589.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-39" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Không giữ hàng]" vertex="1">
+          <mxGeometry height="30" width="90" x="130" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-40" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="115" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-49" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="745" width="100" x="390" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-50" parent="085lsYlxyAI1F-zsbePC-49" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-5" parent="085lsYlxyAI1F-zsbePC-49" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-51" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="745" width="100" x="570" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-52" parent="085lsYlxyAI1F-zsbePC-51" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-6" parent="085lsYlxyAI1F-zsbePC-51" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-26" parent="085lsYlxyAI1F-zsbePC-51" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-450" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-27" parent="085lsYlxyAI1F-zsbePC-51" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-130" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-28" parent="085lsYlxyAI1F-zsbePC-51" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="50" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-29" edge="1" parent="085lsYlxyAI1F-zsbePC-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Nhập số lượng mới và cập nhật/xoá">
+          <mxGeometry relative="1" x="-0.049" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-280" y="571" />
+              <mxPoint x="-280" y="565" />
+            </Array>
+            <mxPoint x="-440" y="571" as="sourcePoint" />
+            <mxPoint x="-130" y="565" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-30" edge="1" parent="085lsYlxyAI1F-zsbePC-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-120" y="566" />
+            </Array>
+            <mxPoint x="-120" y="565" as="sourcePoint" />
+            <mxPoint x="55" y="566" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-31" edge="1" parent="085lsYlxyAI1F-zsbePC-51" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra và cập nhật">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="595" />
+            </Array>
+            <mxPoint x="60" y="565" as="sourcePoint" />
+            <mxPoint x="65" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-32" edge="1" parent="085lsYlxyAI1F-zsbePC-51" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-15" y="620.08" />
+            </Array>
+            <mxPoint x="50" y="619.91" as="sourcePoint" />
+            <mxPoint x="-120" y="620.08" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-33" edge="1" parent="085lsYlxyAI1F-zsbePC-51" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo cập nhật thành công">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-135.00000000000023" y="620.2099999999999" as="sourcePoint" />
+            <mxPoint x="-435" y="619.79" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="085lsYlxyAI1F-zsbePC-53" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="735" width="100" x="770" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="085lsYlxyAI1F-zsbePC-51" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="445" y="311" />
+            </Array>
+            <mxPoint x="445" y="310" as="sourcePoint" />
+            <mxPoint x="635" y="311" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về dữ liệu giỏ hàng user">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="550" y="360.17" />
+            </Array>
+            <mxPoint x="615" y="360" as="sourcePoint" />
+            <mxPoint x="445" y="360.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-3" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy xuất session">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="355" />
+            </Array>
+            <mxPoint x="625" y="325" as="sourcePoint" />
+            <mxPoint x="630" y="355" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị chi tiết mục trong giỏ, đơn giá, thành tiền....">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="429.9999999999998" y="370.41999999999996" as="sourcePoint" />
+            <mxPoint x="130" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-8" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Chọn &quot;Huỷ giữ hàng&quot;">
+          <mxGeometry relative="1" x="-0.049" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="285" y="496" />
+              <mxPoint x="285" y="490" />
+            </Array>
+            <mxPoint x="125" y="496" as="sourcePoint" />
+            <mxPoint x="435" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="445" y="491" />
+            </Array>
+            <mxPoint x="445" y="490" as="sourcePoint" />
+            <mxPoint x="620" y="491" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-11" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Clear số lượng">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="520" />
+            </Array>
+            <mxPoint x="625" y="490" as="sourcePoint" />
+            <mxPoint x="630" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-12" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="550" y="545.08" />
+            </Array>
+            <mxPoint x="615" y="544.91" as="sourcePoint" />
+            <mxPoint x="445" y="545.08" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf2m89mt9vLgGUqRvM5G-14" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo clear thành công">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="429.9999999999998" y="545.2099999999999" as="sourcePoint" />
+            <mxPoint x="130" y="544.79" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="hjD-89DhkfhObNKyghg_" name="Page-23">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="760" width="20" x="530" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-2" parent="H_ZwMyJRJ5eEgB2w44LE-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Khách hàng" vertex="1">
+          <mxGeometry height="30" width="80" x="500" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-4" edge="1" parent="1" source="H_ZwMyJRJ5eEgB2w44LE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Chọn cập nhật/xoá giỏ hàng">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="700" y="760" />
+              <mxPoint x="700" y="754" />
+            </Array>
+            <mxPoint x="685" y="754" as="sourcePoint" />
+            <mxPoint x="850" y="754" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=180;height=30;" value="alt" vertex="1">
+          <mxGeometry height="440" width="890" x="470" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Không hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="560" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.001;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470.0000000000001" y="1041.1999999999998" as="sourcePoint" />
+            <mxPoint x="1360" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-9" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="535" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="745" width="100" x="810" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-13" parent="H_ZwMyJRJ5eEgB2w44LE-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-14" parent="H_ZwMyJRJ5eEgB2w44LE-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-15" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="745" width="100" x="990" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-16" parent="H_ZwMyJRJ5eEgB2w44LE-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-17" parent="H_ZwMyJRJ5eEgB2w44LE-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-18" parent="H_ZwMyJRJ5eEgB2w44LE-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-19" parent="H_ZwMyJRJ5eEgB2w44LE-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-20" parent="H_ZwMyJRJ5eEgB2w44LE-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-24" edge="1" parent="H_ZwMyJRJ5eEgB2w44LE-15" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về dữ liệu giỏ hàng mới">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-20" y="600.08" />
+            </Array>
+            <mxPoint x="45" y="599.91" as="sourcePoint" />
+            <mxPoint x="-125" y="600.08" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-25" edge="1" parent="H_ZwMyJRJ5eEgB2w44LE-15" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị giỏ hàng mới">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-140.00000000000023" y="600.2099999999999" as="sourcePoint" />
+            <mxPoint x="-440" y="599.79" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-26" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="735" width="100" x="1190" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-40" parent="H_ZwMyJRJ5eEgB2w44LE-26" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-43" parent="H_ZwMyJRJ5eEgB2w44LE-26" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-45" parent="H_ZwMyJRJ5eEgB2w44LE-26" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-28" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="H_ZwMyJRJ5eEgB2w44LE-15" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="865" y="761" />
+            </Array>
+            <mxPoint x="865" y="760" as="sourcePoint" />
+            <mxPoint x="1055" y="761" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-29" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về dữ liệu giỏ hàng user">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="970" y="810.1700000000001" />
+            </Array>
+            <mxPoint x="1035" y="810" as="sourcePoint" />
+            <mxPoint x="865" y="810.1700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-30" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy xuất session">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1075" y="805" />
+            </Array>
+            <mxPoint x="1045" y="775" as="sourcePoint" />
+            <mxPoint x="1050" y="805" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị chi tiết mục trong giỏ, đơn giá, thành tiền....">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="849.9999999999998" y="820.42" as="sourcePoint" />
+            <mxPoint x="550" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-35" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="965" y="960.1" />
+            </Array>
+            <mxPoint x="1030" y="959.93" as="sourcePoint" />
+            <mxPoint x="860" y="960.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo số lượng không hợp lệ/hết tồn kho">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="844.9999999999998" y="960.2299999999999" as="sourcePoint" />
+            <mxPoint x="545" y="959.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-37" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="H_ZwMyJRJ5eEgB2w44LE-12" value="Chọn &quot;Huỷ giữ hàng&quot;">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="715" y="840" />
+              <mxPoint x="715" y="834" />
+            </Array>
+            <mxPoint x="555" y="840" as="sourcePoint" />
+            <mxPoint x="865" y="834" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-38" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="865" y="851" />
+            </Array>
+            <mxPoint x="865" y="850" as="sourcePoint" />
+            <mxPoint x="1040" y="851" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-41" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1050" y="856" />
+            </Array>
+            <mxPoint x="1050" y="855" as="sourcePoint" />
+            <mxPoint x="1225" y="856" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-42" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra tồn kho">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1275" y="900" />
+            </Array>
+            <mxPoint x="1245" y="870" as="sourcePoint" />
+            <mxPoint x="1250" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-44" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1155" y="965.19" />
+            </Array>
+            <mxPoint x="1220" y="965.02" as="sourcePoint" />
+            <mxPoint x="1050" y="965.19" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-8" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="545" y="1048" as="geometry" />
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-46" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1155" y="1120.17" />
+            </Array>
+            <mxPoint x="1220" y="1120" as="sourcePoint" />
+            <mxPoint x="1050" y="1120.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H_ZwMyJRJ5eEgB2w44LE-47" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Thực hiện cập nhật">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="1162.5" />
+            </Array>
+            <mxPoint x="1050" y="1132.5" as="sourcePoint" />
+            <mxPoint x="1055" y="1162.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="FjUa75v6rZcxKM4yKhmS" name="Page-24">
+    <mxGraphModel dx="1954" dy="1107" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="760" width="20" x="400" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-2" parent="hyWag2y8xPrnhUzXX4Qo-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Khách hàng" vertex="1">
+          <mxGeometry height="30" width="80" x="370" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-4" edge="1" parent="1" source="hyWag2y8xPrnhUzXX4Qo-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Chọn &quot;Tiến hành đặt hàng&quot;">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="570" y="920" />
+              <mxPoint x="570" y="914" />
+            </Array>
+            <mxPoint x="555" y="914" as="sourcePoint" />
+            <mxPoint x="720" y="914" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=180;height=30;" value="alt" vertex="1">
+          <mxGeometry height="440" width="890" x="340" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Không hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="430" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.001;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="340.0000000000001" y="1201.1999999999998" as="sourcePoint" />
+            <mxPoint x="1230" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-8" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="405" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="745" width="100" x="680" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-10" parent="hyWag2y8xPrnhUzXX4Qo-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-11" parent="hyWag2y8xPrnhUzXX4Qo-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="745" width="100" x="860" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-13" parent="hyWag2y8xPrnhUzXX4Qo-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-14" parent="hyWag2y8xPrnhUzXX4Qo-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-15" parent="hyWag2y8xPrnhUzXX4Qo-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-16" parent="hyWag2y8xPrnhUzXX4Qo-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-17" parent="hyWag2y8xPrnhUzXX4Qo-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-18" edge="1" parent="hyWag2y8xPrnhUzXX4Qo-12" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-20" y="600.08" />
+            </Array>
+            <mxPoint x="45" y="599.91" as="sourcePoint" />
+            <mxPoint x="-125" y="600.08" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-19" edge="1" parent="hyWag2y8xPrnhUzXX4Qo-12" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị thông tin chi tiết đơn hàng đã đặt">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-140.00000000000023" y="600.2099999999999" as="sourcePoint" />
+            <mxPoint x="-440" y="599.79" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-20" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="735" width="100" x="1060" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-23" parent="hyWag2y8xPrnhUzXX4Qo-20" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="hyWag2y8xPrnhUzXX4Qo-12" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="735" y="921" />
+            </Array>
+            <mxPoint x="735" y="920" as="sourcePoint" />
+            <mxPoint x="925" y="921" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về dữ liệu giỏ hàng user">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="840" y="970.1700000000001" />
+            </Array>
+            <mxPoint x="905" y="970" as="sourcePoint" />
+            <mxPoint x="735" y="970.1700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-26" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy xuất session">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="945" y="965" />
+            </Array>
+            <mxPoint x="915" y="935" as="sourcePoint" />
+            <mxPoint x="920" y="965" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị sản phẩm, tổng tiền và form đặt hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="719.9999999999998" y="980.42" as="sourcePoint" />
+            <mxPoint x="420" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-28" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="835" y="1120.1" />
+            </Array>
+            <mxPoint x="900" y="1119.9299999999998" as="sourcePoint" />
+            <mxPoint x="730" y="1120.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-29" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo thông tin nhập vào không hợp lệ, yêu cầu&lt;div&gt;nhập lại&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0335" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="714.9999999999998" y="1120.23" as="sourcePoint" />
+            <mxPoint x="415" y="1119.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-30" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="hyWag2y8xPrnhUzXX4Qo-9" value="Điền thông tin đặt hàng và chọn &quot;COD&quot;">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="585" y="1000" />
+              <mxPoint x="585" y="994" />
+            </Array>
+            <mxPoint x="425" y="1000" as="sourcePoint" />
+            <mxPoint x="735" y="994" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-31" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="735" y="1011" />
+            </Array>
+            <mxPoint x="735" y="1010" as="sourcePoint" />
+            <mxPoint x="910" y="1011" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-35" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="415" y="1208" as="geometry" />
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1025" y="1307.5900000000001" />
+            </Array>
+            <mxPoint x="1090" y="1307.42" as="sourcePoint" />
+            <mxPoint x="920" y="1307.5900000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-38" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra thông tin nhập vào">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="945" y="1045" />
+            </Array>
+            <mxPoint x="915" y="1015" as="sourcePoint" />
+            <mxPoint x="920" y="1045" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-39" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi thông tin đặt hàng">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="923" y="1251" />
+            </Array>
+            <mxPoint x="923" y="1250" as="sourcePoint" />
+            <mxPoint x="1098" y="1251" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hyWag2y8xPrnhUzXX4Qo-40" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Tiến hành lưu đơn">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1145" y="1290" />
+            </Array>
+            <mxPoint x="1115" y="1260" as="sourcePoint" />
+            <mxPoint x="1120" y="1290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="IGTKgvWJJ54GWFG-sE65" name="Page-9">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="760" width="20" x="-271" y="331" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-2" parent="R7UgqZPAkaFRZYB9WFgj-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Khách hàng" vertex="1">
+          <mxGeometry height="30" width="80" x="-301" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-4" edge="1" parent="1" source="R7UgqZPAkaFRZYB9WFgj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Chọn &quot;Tiến hành đặt hàng&quot;">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-101" y="541" />
+              <mxPoint x="-101" y="535" />
+            </Array>
+            <mxPoint x="-116" y="535" as="sourcePoint" />
+            <mxPoint x="49" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=180;height=30;" value="alt" vertex="1">
+          <mxGeometry height="440" width="890" x="-331" y="661" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Không hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="-241" y="691" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.001;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-330.9999999999999" y="822.1999999999998" as="sourcePoint" />
+            <mxPoint x="559" y="821" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-8" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-266" y="701" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="745" width="100" x="9" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-10" parent="R7UgqZPAkaFRZYB9WFgj-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-11" parent="R7UgqZPAkaFRZYB9WFgj-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="745" width="100" x="189" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-13" parent="R7UgqZPAkaFRZYB9WFgj-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-14" parent="R7UgqZPAkaFRZYB9WFgj-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-15" parent="R7UgqZPAkaFRZYB9WFgj-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-16" parent="R7UgqZPAkaFRZYB9WFgj-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-17" parent="R7UgqZPAkaFRZYB9WFgj-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-18" edge="1" parent="R7UgqZPAkaFRZYB9WFgj-12" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-20" y="600.08" />
+            </Array>
+            <mxPoint x="45" y="599.91" as="sourcePoint" />
+            <mxPoint x="-125" y="600.08" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-19" edge="1" parent="R7UgqZPAkaFRZYB9WFgj-12" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị thông tin chi tiết đơn hàng đã đặt">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-140.00000000000023" y="600.2099999999999" as="sourcePoint" />
+            <mxPoint x="-440" y="599.79" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-20" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="735" width="100" x="389" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-21" parent="R7UgqZPAkaFRZYB9WFgj-20" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-22" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="R7UgqZPAkaFRZYB9WFgj-12" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="64" y="542" />
+            </Array>
+            <mxPoint x="64" y="541" as="sourcePoint" />
+            <mxPoint x="254" y="542" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về dữ liệu giỏ hàng user">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="169" y="591.1700000000001" />
+            </Array>
+            <mxPoint x="234" y="591" as="sourcePoint" />
+            <mxPoint x="64" y="591.1700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-24" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy xuất session">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="274" y="586" />
+            </Array>
+            <mxPoint x="244" y="556" as="sourcePoint" />
+            <mxPoint x="249" y="586" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị sản phẩm, tổng tiền và form đặt hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="48.99999999999977" y="601.42" as="sourcePoint" />
+            <mxPoint x="-251" y="601" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-26" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="164" y="741.0999999999999" />
+            </Array>
+            <mxPoint x="229" y="740.9299999999998" as="sourcePoint" />
+            <mxPoint x="59" y="741.0999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo thông tin nhập vào không hợp lệ, yêu cầu&lt;div&gt;nhập lại&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0335" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="43.99999999999977" y="741.23" as="sourcePoint" />
+            <mxPoint x="-256" y="740.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-28" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="R7UgqZPAkaFRZYB9WFgj-9" value="Điền thông tin đặt hàng và chọn &quot;Chuyển khoản&quot;">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-86" y="621" />
+              <mxPoint x="-86" y="615" />
+            </Array>
+            <mxPoint x="-246" y="621" as="sourcePoint" />
+            <mxPoint x="64" y="615" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-29" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="64" y="632" />
+            </Array>
+            <mxPoint x="64" y="631" as="sourcePoint" />
+            <mxPoint x="239" y="632" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-30" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="-256" y="829" as="geometry" />
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="360" y="950.1700000000002" />
+            </Array>
+            <mxPoint x="425" y="950.0000000000001" as="sourcePoint" />
+            <mxPoint x="255" y="950.1700000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-32" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra thông tin nhập vào">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="274" y="666" />
+            </Array>
+            <mxPoint x="244" y="636" as="sourcePoint" />
+            <mxPoint x="249" y="666" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-34" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Tiến hành lưu đơn">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="474" y="933.5" />
+            </Array>
+            <mxPoint x="444" y="903.5" as="sourcePoint" />
+            <mxPoint x="449" y="933.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-35" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về QR thanh toán và dữ liệu&lt;div&gt;đơn hàng&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="169" y="881.08" />
+            </Array>
+            <mxPoint x="234" y="880.91" as="sourcePoint" />
+            <mxPoint x="64" y="881.08" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7UgqZPAkaFRZYB9WFgj-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị QR thanh toán và dữ liệu&lt;div&gt;đơn hàng&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="43.99999999999977" y="890.42" as="sourcePoint" />
+            <mxPoint x="-256" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f0i03Kh_lpbLcm76UFfX-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="R7UgqZPAkaFRZYB9WFgj-9" value="Xác nhận thanh toán">
+          <mxGeometry relative="1" x="-0.3816" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-251" y="911" />
+            </Array>
+            <mxPoint x="-251" y="910" as="sourcePoint" />
+            <mxPoint x="-76" y="911" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f0i03Kh_lpbLcm76UFfX-3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="R7UgqZPAkaFRZYB9WFgj-12" value="Gửi thông tin đặt hàng">
+          <mxGeometry relative="1" x="0.1261" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="69" y="914" />
+            </Array>
+            <mxPoint x="69" y="913" as="sourcePoint" />
+            <mxPoint x="244" y="914" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f0i03Kh_lpbLcm76UFfX-4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi thông tin đặt hàng">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="252" y="901" />
+            </Array>
+            <mxPoint x="252" y="900" as="sourcePoint" />
+            <mxPoint x="427" y="901" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="gOuCyv3xc4RX9uswHV9X" name="Page-30">
+    <mxGraphModel dx="1294" dy="919" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="680" width="20" x="780" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-2" parent="Mp7y7TjekIhp0BO6G7P6-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Quản trị viên" vertex="1">
+          <mxGeometry height="30" width="80" x="750" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-4" edge="1" parent="1" source="Mp7y7TjekIhp0BO6G7P6-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Chọn &quot;Thêm sản phẩm&quot;">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="950" y="720" />
+              <mxPoint x="950" y="714" />
+            </Array>
+            <mxPoint x="935" y="714" as="sourcePoint" />
+            <mxPoint x="1100" y="714" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=180;height=30;" value="alt" vertex="1">
+          <mxGeometry height="370" width="890" x="720" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Không hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="810" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.001;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720.0000000000001" y="1001.1999999999998" as="sourcePoint" />
+            <mxPoint x="1610" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-8" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="785" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="665" width="100" x="1060" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-10" parent="Mp7y7TjekIhp0BO6G7P6-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-11" parent="Mp7y7TjekIhp0BO6G7P6-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="655" width="100" x="1240" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-13" parent="Mp7y7TjekIhp0BO6G7P6-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-14" parent="Mp7y7TjekIhp0BO6G7P6-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-15" parent="Mp7y7TjekIhp0BO6G7P6-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-16" parent="Mp7y7TjekIhp0BO6G7P6-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-17" parent="Mp7y7TjekIhp0BO6G7P6-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-20" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="655" width="100" x="1440" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-21" parent="Mp7y7TjekIhp0BO6G7P6-20" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-24" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy xuất session">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1325" y="765" />
+            </Array>
+            <mxPoint x="1295" y="735" as="sourcePoint" />
+            <mxPoint x="1300" y="765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị form thêm sản phẩm và danh sách danh mục">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1099.9999999999998" y="767.7099999999999" as="sourcePoint" />
+            <mxPoint x="800" y="767.29" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-26" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1215" y="920.0999999999999" />
+            </Array>
+            <mxPoint x="1280" y="919.9299999999998" as="sourcePoint" />
+            <mxPoint x="1110" y="920.0999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo thông tin nhập vào không hợp lệ, yêu cầu&lt;div&gt;nhập lại&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0335" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1094.9999999999998" y="920.23" as="sourcePoint" />
+            <mxPoint x="795" y="919.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-28" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="Mp7y7TjekIhp0BO6G7P6-9" value="Điền thông tin sản phẩm mới và bấm Lưu">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="965" y="800" />
+              <mxPoint x="965" y="794" />
+            </Array>
+            <mxPoint x="805" y="800" as="sourcePoint" />
+            <mxPoint x="1115" y="794" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-29" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1115" y="811" />
+            </Array>
+            <mxPoint x="1115" y="810" as="sourcePoint" />
+            <mxPoint x="1290" y="811" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-30" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="795" y="1008" as="geometry" />
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin sản phẩm">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1400" y="1097.5800000000002" />
+            </Array>
+            <mxPoint x="1465" y="1097.41" as="sourcePoint" />
+            <mxPoint x="1295" y="1097.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-32" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra thông tin nhập vào">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1325" y="845" />
+            </Array>
+            <mxPoint x="1295" y="815" as="sourcePoint" />
+            <mxPoint x="1300" y="845" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-33" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Tiến hành lưu&amp;nbsp;&lt;div&gt;sản phẩm&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1525" y="1090" />
+            </Array>
+            <mxPoint x="1495" y="1060" as="sourcePoint" />
+            <mxPoint x="1500" y="1090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-38" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi thông tin sản phẩm mới">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1303" y="1051" />
+            </Array>
+            <mxPoint x="1303" y="1050" as="sourcePoint" />
+            <mxPoint x="1478" y="1051" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-19" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị thông tin chi tiết sản phẩm đã đặt">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1094.9999999999998" y="1080.42" as="sourcePoint" />
+            <mxPoint x="795" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mp7y7TjekIhp0BO6G7P6-18" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin sản phẩm">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1220" y="1092.5900000000001" />
+            </Array>
+            <mxPoint x="1285" y="1092.42" as="sourcePoint" />
+            <mxPoint x="1115" y="1092.5900000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="lYA0Ezd2cH7HJ8FMu-kY" name="Page-32">
+    <mxGraphModel dx="1559" dy="1107" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="680" width="20" x="370" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-2" parent="iY4Pjsm9KJ7AAKUDfOZE-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Quản trị viên" vertex="1">
+          <mxGeometry height="30" width="80" x="340" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-4" edge="1" parent="1" source="iY4Pjsm9KJ7AAKUDfOZE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Mở &quot;Tồn kho của 1 biển thể&quot;">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="540" y="410" />
+              <mxPoint x="540" y="404" />
+            </Array>
+            <mxPoint x="525" y="404" as="sourcePoint" />
+            <mxPoint x="690" y="404" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=180;height=30;" value="alt" vertex="1">
+          <mxGeometry height="370" width="890" x="310" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Không hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="400" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.001;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310.0000000000001" y="691.1999999999998" as="sourcePoint" />
+            <mxPoint x="1200" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-8" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="375" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="665" width="100" x="650" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-10" parent="iY4Pjsm9KJ7AAKUDfOZE-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-11" parent="iY4Pjsm9KJ7AAKUDfOZE-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="655" width="100" x="830" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-13" parent="iY4Pjsm9KJ7AAKUDfOZE-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-14" parent="iY4Pjsm9KJ7AAKUDfOZE-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-15" parent="iY4Pjsm9KJ7AAKUDfOZE-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-16" parent="iY4Pjsm9KJ7AAKUDfOZE-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-17" parent="iY4Pjsm9KJ7AAKUDfOZE-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-18" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="655" width="100" x="1030" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-19" parent="iY4Pjsm9KJ7AAKUDfOZE-18" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-20" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy xuất session">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="915" y="455" />
+            </Array>
+            <mxPoint x="885" y="425" as="sourcePoint" />
+            <mxPoint x="890" y="455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị các biến thể, tồn kho và trạng thái">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="689.9999999999998" y="457.7099999999999" as="sourcePoint" />
+            <mxPoint x="390" y="457.28999999999996" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="805" y="610.0999999999999" />
+            </Array>
+            <mxPoint x="870" y="609.9299999999998" as="sourcePoint" />
+            <mxPoint x="700" y="610.0999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo thông tin nhập vào không hợp lệ, yêu cầu&lt;div&gt;nhập lại&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0335" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="684.9999999999998" y="610.23" as="sourcePoint" />
+            <mxPoint x="385" y="609.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="iY4Pjsm9KJ7AAKUDfOZE-9" value="Chọn thêm/sửa/xóa biến thể và bấm Lưu">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="555" y="490" />
+              <mxPoint x="555" y="484" />
+            </Array>
+            <mxPoint x="395" y="490" as="sourcePoint" />
+            <mxPoint x="705" y="484" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="705" y="491" />
+            </Array>
+            <mxPoint x="705" y="490" as="sourcePoint" />
+            <mxPoint x="880" y="491" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-26" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="385" y="698" as="geometry" />
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin biển thể">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="990" y="787.5800000000002" />
+            </Array>
+            <mxPoint x="1055" y="787.4100000000001" as="sourcePoint" />
+            <mxPoint x="885" y="787.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-28" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra thông tin nhập vào">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="915" y="535" />
+            </Array>
+            <mxPoint x="885" y="505" as="sourcePoint" />
+            <mxPoint x="890" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-29" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Tiến hành lưu&amp;nbsp;&lt;div&gt;biển thể&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1115" y="780" />
+            </Array>
+            <mxPoint x="1085" y="750" as="sourcePoint" />
+            <mxPoint x="1090" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-30" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi thông tin biến thể cần lưu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="893" y="741" />
+            </Array>
+            <mxPoint x="893" y="740" as="sourcePoint" />
+            <mxPoint x="1068" y="741" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị thông tin danh sách biến thể mới">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="684.9999999999998" y="770.4200000000001" as="sourcePoint" />
+            <mxPoint x="385" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iY4Pjsm9KJ7AAKUDfOZE-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin biển thể">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="810" y="782.5900000000001" />
+            </Array>
+            <mxPoint x="875" y="782.4200000000001" as="sourcePoint" />
+            <mxPoint x="705" y="782.5900000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="PJ9GNBl2MBii8YCGE9tR" name="Page-33">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="680" width="20" x="420" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-2" parent="TUVzda5qaXNUkdo4-Hh8-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="160" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Quản trị viên" vertex="1">
+          <mxGeometry height="30" width="80" x="390" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-4" edge="1" parent="1" source="TUVzda5qaXNUkdo4-Hh8-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Chọn &quot;Nhập hàng&quot;">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="590" y="830" />
+              <mxPoint x="590" y="824" />
+            </Array>
+            <mxPoint x="575" y="824" as="sourcePoint" />
+            <mxPoint x="740" y="824" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=180;height=30;" value="alt" vertex="1">
+          <mxGeometry height="370" width="890" x="360" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Không hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="510" y="1022.5" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.001;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360.0000000000001" y="1133.6" as="sourcePoint" />
+            <mxPoint x="1250" y="1132.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-8" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="425" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="665" width="100" x="700" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-10" parent="TUVzda5qaXNUkdo4-Hh8-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-11" parent="TUVzda5qaXNUkdo4-Hh8-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="655" width="100" x="880" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-13" parent="TUVzda5qaXNUkdo4-Hh8-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-14" parent="TUVzda5qaXNUkdo4-Hh8-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-15" parent="TUVzda5qaXNUkdo4-Hh8-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-16" parent="TUVzda5qaXNUkdo4-Hh8-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-17" parent="TUVzda5qaXNUkdo4-Hh8-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-18" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="655" width="100" x="1080" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-19" parent="TUVzda5qaXNUkdo4-Hh8-18" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-20" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="965" y="920" />
+            </Array>
+            <mxPoint x="935" y="890" as="sourcePoint" />
+            <mxPoint x="940" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị form nhập hàng và danh sách sản phẩm có sẵn">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="739.9999999999998" y="877.7099999999999" as="sourcePoint" />
+            <mxPoint x="440" y="877.29" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="860" y="1070.1699999999998" />
+            </Array>
+            <mxPoint x="925" y="1069.9999999999998" as="sourcePoint" />
+            <mxPoint x="755" y="1070.1699999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo thông tin nhập vào không hợp lệ, yêu cầu&lt;div&gt;nhập lại&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0335" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="734.9999999999998" y="1070.42" as="sourcePoint" />
+            <mxPoint x="435" y="1070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Nhập đơn giá thực tế, số lượng và kiểm tra">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="600.5" y="896" />
+              <mxPoint x="600.5" y="890" />
+            </Array>
+            <mxPoint x="440.5" y="896" as="sourcePoint" />
+            <mxPoint x="745" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="755" y="890.5" />
+            </Array>
+            <mxPoint x="755" y="889.5" as="sourcePoint" />
+            <mxPoint x="930" y="890.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-26" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="440" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin phiếu nhập">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1040" y="1207.5800000000002" />
+            </Array>
+            <mxPoint x="1105" y="1207.41" as="sourcePoint" />
+            <mxPoint x="935" y="1207.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-29" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Tiến hành lưu&amp;nbsp;&lt;div&gt;phiếu nhập&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1165" y="1200" />
+            </Array>
+            <mxPoint x="1135" y="1170" as="sourcePoint" />
+            <mxPoint x="1140" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-30" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi thông tin phiếu nhập cần lưu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="943" y="1161" />
+            </Array>
+            <mxPoint x="943" y="1160" as="sourcePoint" />
+            <mxPoint x="1118" y="1161" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị thông tin danh sách phiếu nhập mới">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="734.9999999999998" y="1190.42" as="sourcePoint" />
+            <mxPoint x="435" y="1190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin phiếu nhập">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="860" y="1202.5900000000001" />
+            </Array>
+            <mxPoint x="925" y="1202.42" as="sourcePoint" />
+            <mxPoint x="755" y="1202.5900000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-33" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thành tiền và tổng giá">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="860" y="935.1700000000001" />
+            </Array>
+            <mxPoint x="925" y="935" as="sourcePoint" />
+            <mxPoint x="755" y="935.1700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-34" edge="1" parent="1" source="TUVzda5qaXNUkdo4-Hh8-9" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thành tiền và tổng giá">
+          <mxGeometry relative="1" x="0.4324" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="555" y="935.0000000000001" />
+            </Array>
+            <mxPoint x="620" y="934.83" as="sourcePoint" />
+            <mxPoint x="450" y="935.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-35" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Xác nhận lưu phiếu nhập">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="600.5" y="956" />
+              <mxPoint x="600.5" y="950" />
+            </Array>
+            <mxPoint x="440.5" y="956" as="sourcePoint" />
+            <mxPoint x="745" y="950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-36" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="755" y="951" />
+            </Array>
+            <mxPoint x="755" y="950" as="sourcePoint" />
+            <mxPoint x="930" y="951" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TUVzda5qaXNUkdo4-Hh8-37" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Validate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="1000" />
+            </Array>
+            <mxPoint x="940" y="970" as="sourcePoint" />
+            <mxPoint x="945" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="K4TyVybqT4VG4ohGzjoN" name="Page-10">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="540" width="20" x="180" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-2" parent="gyAoINV7xuFKDfvVLBtP-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="160" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Quản trị viên" vertex="1">
+          <mxGeometry height="30" width="80" x="150" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-4" edge="1" parent="1" source="gyAoINV7xuFKDfvVLBtP-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Chọn &quot;Quản lý đơn hàng&quot;">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="350" y="620" />
+              <mxPoint x="350" y="614" />
+            </Array>
+            <mxPoint x="335" y="614" as="sourcePoint" />
+            <mxPoint x="500" y="614" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="515" width="100" x="460" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-10" parent="gyAoINV7xuFKDfvVLBtP-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="505" width="100" x="640" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-13" parent="gyAoINV7xuFKDfvVLBtP-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-15" parent="gyAoINV7xuFKDfvVLBtP-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-16" parent="gyAoINV7xuFKDfvVLBtP-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-18" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="480" width="100" x="840" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-19" parent="gyAoINV7xuFKDfvVLBtP-18" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="m--1xEsmWG_4_wseSQiX-5" parent="gyAoINV7xuFKDfvVLBtP-18" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-20" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="725" y="710" />
+            </Array>
+            <mxPoint x="695" y="680" as="sourcePoint" />
+            <mxPoint x="700" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị danh sách đơn và trạng thái hiện tại">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="499.9999999999998" y="667.7099999999999" as="sourcePoint" />
+            <mxPoint x="200" y="667.29" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Chọn 1 đơn và bấm &quot;Xem chi tiết">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="360.5" y="686" />
+              <mxPoint x="360.5" y="680" />
+            </Array>
+            <mxPoint x="200.5" y="686" as="sourcePoint" />
+            <mxPoint x="505" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="515" y="680.5" />
+            </Array>
+            <mxPoint x="515" y="679.5" as="sourcePoint" />
+            <mxPoint x="690" y="680.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-27" edge="1" parent="1" source="gyAoINV7xuFKDfvVLBtP-17" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="865" y="837.4100000000001" as="sourcePoint" />
+            <mxPoint x="695" y="837.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-28" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Tiến hành lưu&amp;nbsp;&lt;div&gt;đơn hàng&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="925" y="790" />
+            </Array>
+            <mxPoint x="895" y="760" as="sourcePoint" />
+            <mxPoint x="900" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-29" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="gyAoINV7xuFKDfvVLBtP-18" value="Gửi thông tin đơn hàng cần lưu">
+          <mxGeometry relative="1" x="0.024" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="703" y="741" />
+            </Array>
+            <mxPoint x="703" y="740" as="sourcePoint" />
+            <mxPoint x="878" y="741" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị thông tin danh sách đơn hàng mới">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="494.9999999999998" y="837.71" as="sourcePoint" />
+            <mxPoint x="195" y="837.29" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="620" y="837.5800000000002" />
+            </Array>
+            <mxPoint x="685" y="837.4100000000001" as="sourcePoint" />
+            <mxPoint x="515" y="837.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về chi tiết đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="620" y="725.1700000000001" />
+            </Array>
+            <mxPoint x="685" y="725" as="sourcePoint" />
+            <mxPoint x="515" y="725.1700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-33" edge="1" parent="1" source="gyAoINV7xuFKDfvVLBtP-9" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị chi tiết đơn hàng">
+          <mxGeometry relative="1" x="0.4324" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="315" y="725.0000000000001" />
+            </Array>
+            <mxPoint x="380" y="724.83" as="sourcePoint" />
+            <mxPoint x="210" y="725.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-34" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Chọn nút chuyển trạng thái tương ứng">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="360.5" y="746" />
+              <mxPoint x="360.5" y="740" />
+            </Array>
+            <mxPoint x="200.5" y="746" as="sourcePoint" />
+            <mxPoint x="505" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-35" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="515" y="741" />
+            </Array>
+            <mxPoint x="515" y="740" as="sourcePoint" />
+            <mxPoint x="690" y="741" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m--1xEsmWG_4_wseSQiX-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="515" y="621" />
+            </Array>
+            <mxPoint x="515" y="620" as="sourcePoint" />
+            <mxPoint x="690" y="621" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m--1xEsmWG_4_wseSQiX-2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về danh sách đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="620" y="670.1700000000001" />
+            </Array>
+            <mxPoint x="685" y="670" as="sourcePoint" />
+            <mxPoint x="515" y="670.1700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m--1xEsmWG_4_wseSQiX-3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" target="gyAoINV7xuFKDfvVLBtP-17" value="Trả về thông tin đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="800" y="837.5800000000002" />
+            </Array>
+            <mxPoint x="865" y="837.4100000000001" as="sourcePoint" />
+            <mxPoint x="695" y="837.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyAoINV7xuFKDfvVLBtP-17" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="685" y="780" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="abrnAR-XWnTnfhpQERSN" name="Page-11">
+    <mxGraphModel dx="1078" dy="-334" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="540" width="20" x="710" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-2" parent="V0XgS5QZaymUGZEy8ToX-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="160" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Quản trị viên" vertex="1">
+          <mxGeometry height="30" width="80" x="680" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-4" edge="1" parent="1" source="V0XgS5QZaymUGZEy8ToX-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Chọn đơn hàng đã hủy">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="880" y="1450" />
+              <mxPoint x="880" y="1444" />
+            </Array>
+            <mxPoint x="865" y="1444" as="sourcePoint" />
+            <mxPoint x="1030" y="1444" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="515" width="100" x="990" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-6" parent="V0XgS5QZaymUGZEy8ToX-5" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-7" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="505" width="100" x="1170" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-8" parent="V0XgS5QZaymUGZEy8ToX-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-9" parent="V0XgS5QZaymUGZEy8ToX-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-10" parent="V0XgS5QZaymUGZEy8ToX-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-11" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="480" width="100" x="1370" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-12" parent="V0XgS5QZaymUGZEy8ToX-11" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-13" parent="V0XgS5QZaymUGZEy8ToX-11" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-14" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Kiểm tra">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1255" y="1540" />
+            </Array>
+            <mxPoint x="1225" y="1510" as="sourcePoint" />
+            <mxPoint x="1230" y="1540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-15" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị chi tiết đơn và thông tin&lt;div&gt;thanh toán&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1029.9999999999998" y="1497.71" as="sourcePoint" />
+            <mxPoint x="730" y="1497.29" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-16" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Bấm Đối xuất">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="890.5" y="1516" />
+              <mxPoint x="890.5" y="1510" />
+            </Array>
+            <mxPoint x="730.5" y="1516" as="sourcePoint" />
+            <mxPoint x="1035" y="1510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-17" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1045" y="1510.5" />
+            </Array>
+            <mxPoint x="1045" y="1509.5" as="sourcePoint" />
+            <mxPoint x="1220" y="1510.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-18" edge="1" parent="1" source="V0XgS5QZaymUGZEy8ToX-30" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="1395" y="1667.41" as="sourcePoint" />
+            <mxPoint x="1225" y="1667.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-19" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Tiến hành lưu&amp;nbsp;&lt;div&gt;đơn hàng&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1455" y="1620" />
+            </Array>
+            <mxPoint x="1425" y="1590" as="sourcePoint" />
+            <mxPoint x="1430" y="1620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-20" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="V0XgS5QZaymUGZEy8ToX-11" value="Gửi thông tin đơn hàng cần lưu">
+          <mxGeometry relative="1" x="0.024" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1233" y="1571" />
+            </Array>
+            <mxPoint x="1233" y="1570" as="sourcePoint" />
+            <mxPoint x="1408" y="1571" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị thông tin đơn hàng mới">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1024.9999999999998" y="1667.71" as="sourcePoint" />
+            <mxPoint x="725" y="1667.29" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1150" y="1667.5800000000002" />
+            </Array>
+            <mxPoint x="1215" y="1667.41" as="sourcePoint" />
+            <mxPoint x="1045" y="1667.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về chi tiết thanh toán">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1150" y="1555.17" />
+            </Array>
+            <mxPoint x="1215" y="1555" as="sourcePoint" />
+            <mxPoint x="1045" y="1555.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Nhập số tiền và bấm lưu">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="890.5" y="1576" />
+              <mxPoint x="890.5" y="1570" />
+            </Array>
+            <mxPoint x="730.5" y="1576" as="sourcePoint" />
+            <mxPoint x="1035" y="1570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-26" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1045" y="1571" />
+            </Array>
+            <mxPoint x="1045" y="1570" as="sourcePoint" />
+            <mxPoint x="1220" y="1571" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-27" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1045" y="1451" />
+            </Array>
+            <mxPoint x="1045" y="1450" as="sourcePoint" />
+            <mxPoint x="1220" y="1451" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-28" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về chi tiết đơn và thông tin&lt;div&gt;thanh toán&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1150" y="1500.17" />
+            </Array>
+            <mxPoint x="1215" y="1500" as="sourcePoint" />
+            <mxPoint x="1045" y="1500.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-29" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" target="V0XgS5QZaymUGZEy8ToX-30" value="Trả về thông tin đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1330" y="1667.5800000000002" />
+            </Array>
+            <mxPoint x="1395" y="1667.41" as="sourcePoint" />
+            <mxPoint x="1225" y="1667.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-30" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="1215" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="V0XgS5QZaymUGZEy8ToX-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị form nhập số tiền">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1029.9999999999998" y="1560.42" as="sourcePoint" />
+            <mxPoint x="730" y="1560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="EW9ANuCnUwFs_yHKrCc6" name="Page-12">
+    <mxGraphModel dx="1294" dy="919" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="680" width="20" x="290" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-2" parent="_6VQfpmFYmEuF2onhdtc-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="160" width="10" x="10" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Khách hàng" vertex="1">
+          <mxGeometry height="30" width="80" x="260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=180;height=30;" value="alt" vertex="1">
+          <mxGeometry height="370" width="890" x="230" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Không hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="380" y="602.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.001;entryY=0.126;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230.0000000000001" y="713.5999999999999" as="sourcePoint" />
+            <mxPoint x="1120" y="712.4000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-8" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="295" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="665" width="100" x="570" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-10" parent="_6VQfpmFYmEuF2onhdtc-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-11" parent="_6VQfpmFYmEuF2onhdtc-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="45" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="655" width="100" x="750" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-13" parent="_6VQfpmFYmEuF2onhdtc-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-14" parent="_6VQfpmFYmEuF2onhdtc-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-15" parent="_6VQfpmFYmEuF2onhdtc-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="-455" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-16" parent="_6VQfpmFYmEuF2onhdtc-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="135" width="10" x="-135" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-17" parent="_6VQfpmFYmEuF2onhdtc-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="115" width="10" x="45" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-18" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="655" width="100" x="950" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-19" parent="_6VQfpmFYmEuF2onhdtc-18" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-20" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy vấn">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1035" y="500" />
+            </Array>
+            <mxPoint x="1005" y="470" as="sourcePoint" />
+            <mxPoint x="1010" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông báo không hợp lệ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="730" y="650.1699999999998" />
+            </Array>
+            <mxPoint x="795" y="649.9999999999998" as="sourcePoint" />
+            <mxPoint x="625" y="650.1699999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Thông báo thông tin nhập vào không hợp lệ, yêu cầu&lt;div&gt;nhập lại&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0335" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="604.9999999999998" y="650.4200000000001" as="sourcePoint" />
+            <mxPoint x="305" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Chọn &quot;Đơn hàng&quot; và chọn chi tiết">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="470.5" y="476" />
+              <mxPoint x="470.5" y="470" />
+            </Array>
+            <mxPoint x="310.5" y="476" as="sourcePoint" />
+            <mxPoint x="615" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="625" y="470.5" />
+            </Array>
+            <mxPoint x="625" y="469.5" as="sourcePoint" />
+            <mxPoint x="800" y="470.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-26" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="[Hợp lệ]" vertex="1">
+          <mxGeometry height="30" width="90" x="310" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin đánh giá">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="910" y="787.5800000000002" />
+            </Array>
+            <mxPoint x="975" y="787.4100000000001" as="sourcePoint" />
+            <mxPoint x="805" y="787.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-28" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Tiến hành lưu&amp;nbsp;&lt;div&gt;đánh giá&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1035" y="780" />
+            </Array>
+            <mxPoint x="1005" y="750" as="sourcePoint" />
+            <mxPoint x="1010" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-29" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi thông tin đánh giá cần lưu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="813" y="741" />
+            </Array>
+            <mxPoint x="813" y="740" as="sourcePoint" />
+            <mxPoint x="988" y="741" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị thông tin đánh giá">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="604.9999999999998" y="770.4200000000001" as="sourcePoint" />
+            <mxPoint x="305" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin đánh giá">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="730" y="782.5900000000001" />
+            </Array>
+            <mxPoint x="795" y="782.4200000000001" as="sourcePoint" />
+            <mxPoint x="625" y="782.5900000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về chi tiết đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="730" y="515.1700000000001" />
+            </Array>
+            <mxPoint x="795" y="515" as="sourcePoint" />
+            <mxPoint x="625" y="515.1700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-33" edge="1" parent="1" source="_6VQfpmFYmEuF2onhdtc-9" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị chi tiết đơn hàng và form viết đánh giá">
+          <mxGeometry relative="1" x="-0.0017" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="425" y="515.0000000000001" />
+            </Array>
+            <mxPoint x="490" y="514.83" as="sourcePoint" />
+            <mxPoint x="320" y="515.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-34" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Chọn sản phẩm và viết đánh giá">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="470.5" y="536" />
+              <mxPoint x="470.5" y="530" />
+            </Array>
+            <mxPoint x="310.5" y="536" as="sourcePoint" />
+            <mxPoint x="615" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-35" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="625" y="531" />
+            </Array>
+            <mxPoint x="625" y="530" as="sourcePoint" />
+            <mxPoint x="800" y="531" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-36" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Validate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="580" />
+            </Array>
+            <mxPoint x="810" y="550" as="sourcePoint" />
+            <mxPoint x="815" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-37" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="810" y="471" />
+            </Array>
+            <mxPoint x="810" y="470" as="sourcePoint" />
+            <mxPoint x="985" y="471" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6VQfpmFYmEuF2onhdtc-38" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về chi tiết đơn hàng">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="915" y="515.6700000000001" />
+            </Array>
+            <mxPoint x="980" y="515.5" as="sourcePoint" />
+            <mxPoint x="810" y="515.6700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="PbJNgz5C_THH9BxnrODA" name="Page-13">
+    <mxGraphModel dx="1294" dy="919" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="380" width="20" x="760" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-2" parent="t9U2KKfS6rH9CPtKxiw_-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="160" width="10" x="5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Quản trị viên" vertex="1">
+          <mxGeometry height="30" width="80" x="730" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-4" edge="1" parent="1" source="t9U2KKfS6rH9CPtKxiw_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" value="Mở trang thống kê">
+          <mxGeometry relative="1" x="-0.0521" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="930" y="1100" />
+              <mxPoint x="930" y="1094" />
+            </Array>
+            <mxPoint x="915" y="1094" as="sourcePoint" />
+            <mxPoint x="1080" y="1094" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Giao diện" vertex="1">
+          <mxGeometry height="355" width="100" x="1040" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-6" parent="t9U2KKfS6rH9CPtKxiw_-5" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-7" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Control" vertex="1">
+          <mxGeometry height="355" width="100" x="1220" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-8" parent="t9U2KKfS6rH9CPtKxiw_-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-11" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="CSDL" vertex="1">
+          <mxGeometry height="355" width="100" x="1420" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-12" parent="t9U2KKfS6rH9CPtKxiw_-11" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="125" width="10" x="45" y="177.5" as="geometry" />
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-15" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị báo cáo từ đầu tháng đến hiện tại">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1079.9999999999998" y="1147.71" as="sourcePoint" />
+            <mxPoint x="780" y="1147.29" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-16" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Chọn khoảng ngày và nhóm&amp;nbsp;">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="940.5" y="1166" />
+              <mxPoint x="940.5" y="1160" />
+            </Array>
+            <mxPoint x="780.5" y="1166" as="sourcePoint" />
+            <mxPoint x="1085" y="1160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-17" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1095" y="1160.5" />
+            </Array>
+            <mxPoint x="1095" y="1159.5" as="sourcePoint" />
+            <mxPoint x="1270" y="1160.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-18" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="1275" y="1317.58" as="sourcePoint" />
+            <mxPoint x="1275" y="1317.5800000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-20" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="t9U2KKfS6rH9CPtKxiw_-11" value="Gửi thông tin đơn hàng cần lưu">
+          <mxGeometry relative="1" x="0.024" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1283" y="1221" />
+            </Array>
+            <mxPoint x="1283" y="1220" as="sourcePoint" />
+            <mxPoint x="1458" y="1221" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về dữ liệu đơn, dòng xuất...">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1200" y="1205.17" />
+            </Array>
+            <mxPoint x="1265" y="1205" as="sourcePoint" />
+            <mxPoint x="1095" y="1205.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Nhập số tiền và bấm lưu">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="940.5" y="1226" />
+              <mxPoint x="940.5" y="1220" />
+            </Array>
+            <mxPoint x="780.5" y="1226" as="sourcePoint" />
+            <mxPoint x="1085" y="1220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1095" y="1221" />
+            </Array>
+            <mxPoint x="1095" y="1220" as="sourcePoint" />
+            <mxPoint x="1270" y="1221" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-26" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1095" y="1101" />
+            </Array>
+            <mxPoint x="1095" y="1100" as="sourcePoint" />
+            <mxPoint x="1270" y="1101" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin báo cáo">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1200" y="1150.17" />
+            </Array>
+            <mxPoint x="1265" y="1150" as="sourcePoint" />
+            <mxPoint x="1095" y="1150.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Hiển thị dữ liệu đơn, dòng xuất">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1079.9999999999998" y="1210.42" as="sourcePoint" />
+            <mxPoint x="780" y="1210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-31" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1283" y="1101" />
+            </Array>
+            <mxPoint x="1283" y="1100" as="sourcePoint" />
+            <mxPoint x="1458" y="1101" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về thông tin báo cáo">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1388" y="1150.17" />
+            </Array>
+            <mxPoint x="1453" y="1150" as="sourcePoint" />
+            <mxPoint x="1283" y="1150.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-33" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy vấn">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1505" y="1140" />
+            </Array>
+            <mxPoint x="1475" y="1110" as="sourcePoint" />
+            <mxPoint x="1480" y="1140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-34" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" value="Gửi yêu cầu">
+          <mxGeometry relative="1" x="0.094" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1280" y="1161" />
+            </Array>
+            <mxPoint x="1280" y="1160" as="sourcePoint" />
+            <mxPoint x="1455" y="1161" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-35" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" value="Truy vấn">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1510" y="1200" />
+            </Array>
+            <mxPoint x="1480" y="1170" as="sourcePoint" />
+            <mxPoint x="1485" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9U2KKfS6rH9CPtKxiw_-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Trả về dữ liệu đơn, dòng xuất...">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1390" y="1200.17" />
+            </Array>
+            <mxPoint x="1455" y="1200" as="sourcePoint" />
+            <mxPoint x="1285" y="1200.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
